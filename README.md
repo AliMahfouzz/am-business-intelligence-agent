@@ -97,24 +97,7 @@ business causality.
 
 ## System Architecture
 
-```mermaid
-flowchart TD
-    A[CSV or Excel dataset] --> B[Data loader]
-    B --> C[Validation engine]
-    C --> D[Business analytics]
-    D --> E[Interactive dashboard]
-    D --> F[Controlled tool registry]
-    G[User question] --> H[Ollama - Qwen3 4B]
-    H --> I[Business agent]
-    I --> F
-    F --> J[Analytical evidence]
-    J --> K{Supported direct answer?}
-    K -->|Yes| L[Verified answer formatter]
-    K -->|No| H
-    L --> M[AI Analyst interface]
-    H --> M
-    D --> N[PDF and JSON report generation]
-```
+![AM Intelligence System Architecture](docs/system-architecture.png)
 
 ## Available Analytical Tools
 
