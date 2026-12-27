@@ -1,0 +1,91 @@
+﻿.stApp {
+    background-color: #F7F5EF;
+}
+
+[data-testid="stSidebar"] {
+    background-color: #FFFFFF;
+    border-right: 1px solid #DFE5EF;
+}
+
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    max-width: 1500px;
+}
+
+.am-brand {
+    color: #163B77;
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: -0.8px;
+    line-height: 1.2;
+}
+
+.am-brand-subtitle {
+    color: #52647B;
+    font-size: 12px;
+    margin-top: 6px;
+    margin-bottom: 24px;
+}
+
+.am-page-title {
+    font-size: 32px;
+    color: #163B77;
+    font-weight: 800;
+    letter-spacing: -0.9px;
+    line-height: 1.2;
+}
+
+.am-page-subtitle {
+    font-size: 14px;
+    color: #64748B;
+    margin-top: 8px;
+    margin-bottom: 24px;
+}
+
+[data-testid="stMetric"] {
+    background: #FFFFFF;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #DFE5EF;
+}
+
+[data-testid="stMetricValue"] {
+    color: #163B77;
+    font-weight: 700;
+}
+
+[data-testid="stPlotlyChart"] {
+    background: #FFFFFF;
+    border-radius: 12px;
+    border: 1px solid #DFE5EF;
+    padding: 8px;
+}
+
+[data-testid="stDataFrame"] {
+    border-radius: 10px;
+}
+
+#MainMenu {
+    visibility: hidden;
+}
+
+footer {
+    visibility: hidden;
+}
+
+[data-testid="stMetric"] {
+    min-height: 115px;
+}
+
+.stButton button[kind="primary"] {
+    border-radius: 9px;
+    font-weight: 600;
+    min-height: 42px;
+}
+
+.stDownloadButton button {
+    border-radius: 8px;
+    background-color: #FFFFFF;
+    color: #163B77;
+}
